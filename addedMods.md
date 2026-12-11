@@ -92,7 +92,7 @@ Here we can keep track of what mods have been added and what version a contribut
 | [Bosses Of Mass Destruction](https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction) | 1.7.5 | Fully Added | # Added all blocks, almost all items, and some of the entities. I unfortunately couldn't find any good IDs for the Void Blossom or Obsidilith.
 | [Botania](https://modrinth.com/mod/botania) | | Partial Support |
 | [Bountiful](https://modrinth.com/mod/bountiful) | 6.0.4 | Fully Added | # Changed Bounty Board to have no properties as the paper had a metalic shine
-| [Bountiful Fares](https://modrinth.com/mod/bountiful-fares) | | Fully Added |
+| [Bountiful Fares](https://modrinth.com/mod/bountiful-fares) | 3.1.2 | Fully Added |
 | [Bountiful Pears](https://modrinth.com/mod/bountiful-pears) | 1.0.1 | Miniscule |
 | [The Box Of Horrors](https://modrinth.com/mod/the-box-of-horrors) | | Partial Support |
 | [Brazilian Delight](https://modrinth.com/mod/braziliandelight) | 1.1.0 | Foliage Only |
