@@ -459,6 +459,7 @@ Here we can keep track of what mods have been added and what version a contribut
 | [Soul Shards Respawn](https://www.curseforge.com/minecraft/mc-mods/soul-shards-respawn) | 1.1.2 | Miniscule |
 | [SoulsWeapons](https://modrinth.com/mod/mariums-soulslike-weaponry) | 1.2 | Partial Support | #Added Ore Glowing
 | [Spawn](https://www.curseforge.com/minecraft/mc-mods/spawn-mod) | 4.0.8 | Partial Support | # Most foliage added with a handful of mobs, bubbles refuse to render with any tested ID
+| [Species](https://modrinth.com/mod/species) | 4.1 | Partial Support |
 | [Spectrum](https://modrinth.com/mod/spectrum) | 1.8.9 | In Testing |
 | [Spelunker's Charm II](https://modrinth.com/mod/spelunkers-charm-ii) | 3.6.0 | Partial Support |
 | [Spelunkery](https://modrinth.com/mod/spelunkery) | 0.3.16 | Fully Added | # Added everything, including the 2 unused blocks.
