@@ -1,4 +1,4 @@
-### Last updated: December 12, 2026, 00:08 UTC
+### Last updated: December 13, 2026, 17:49 UTC
 [# Copyright (c) 2026 SpacEagle17 – MIT License (https://opensource.org/licenses/MIT) or credit-only use, see https://github.com/EuphoriaPatches/propertiesFiles#license]: #
 # CURRENTLY ADDED MODS
 ### WHERE TO CONTRIBUTE:
@@ -479,8 +479,8 @@ Here we can keep track of what mods have been added and what version a contribut
 | [TerraFirmaCraft](https://modrinth.com/mod/terrafirmacraft) | 4.0.11-beta | Fully Added | # The server day counter does not increment and thus, seasons and other related time features do not currently work properly. Neither does trims due to hardcoded code within Iris
 | [TerraFirmaCraft Plus](https://www.curseforge.com/minecraft/mc-mods/terrafirmacraftplus) | 0.89.1 | Partial Support | # All light blocks, fluids, foliage and plants added, almost all branches added.
 | [Terrestria](https://modrinth.com/mod/terrestria) | | Foliage Only |
-| [TFCPlus Bids](https://www.curseforge.com/minecraft/mc-mods/tfcplus-bids) | 1.2.0 | Partial Support | firepit, BrackenFern, MoreGrass and ScrewPress blocks.
 | [TFC+ Thin Ice](https://www.curseforge.com/minecraft/mc-mods/tfc-thin-ice) | 1.0 | Fully Added |
+| [TFCPlus Bids](https://www.curseforge.com/minecraft/mc-mods/tfcplus-bids) | 1.2.0 | Partial Support | firepit, BrackenFern, MoreGrass and ScrewPress blocks.
 | [Thaumcraft](https://www.curseforge.com/minecraft/mc-mods/thaumcraft) | 1.7.10-4.2.3.5 | Miniscule | # Plants and leaves only
 | [Thaumic Bases](https://www.curseforge.com/minecraft/mc-mods/thaumic-bases) | 1.8.13 | Miniscule | # Saplings only
 | [THE UNDEAD REVAMPED](https://www.curseforge.com/minecraft/mc-mods/theundead) | | Miniscule |
