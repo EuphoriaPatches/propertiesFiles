@@ -377,6 +377,7 @@ Here we can keep track of what mods have been added and what version a contribut
 | [Neapolitan](https://www.curseforge.com/minecraft/mc-mods/neapolitan) | 5.0.0 | Foliage Only |
 | [Nekomas Fixed](https://modrinth.com/mod/nekomas-fixed) | 0.5.4 | Fully Added |
 | [Neo Eco AE Extension](https://modrinth.com/mod/neoecoae) | 21.1.1 | Ores Only |
+| [Neo Vitae](https://modrinth.com/mod/neovitae) | 1.1.57 | Partial Support | # Light sources and emissive blocks. Blood Lamp colors need 1.1.57 or newer
 | [Neon Lamps](https://curseforge.com/minecraft/mc-mods/neon-lamps) | 1.0.0 | Fully Added |
 | [Nether Archives](https://modrinth.com/mod/nether-archives) | 0.3.6 | Fully Added |
 | [Nether's Delight](https://modrinth.com/mod/nethers-delight) | | In Testing | # Why is soil in the Deepslate Diamond Ore ID??
