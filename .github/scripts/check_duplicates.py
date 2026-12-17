@@ -19,6 +19,7 @@ from itertools import combinations
 GROUPS = {
     "item.properties": ["item.properties"],
     "entity.properties": ["entity.properties"],
+    "particle.properties": ["particle.properties"],
     "blockProperties/1.13+": ["blockProperties/tags/tags.properties", "blockProperties/1.13+/*.properties",
                               "blockProperties/renderlayers/renderlayers.properties"],
     "blockProperties/1.7.10": ["blockProperties/1.7.10/block.properties"],
@@ -93,7 +94,7 @@ def find_duplicates(root, paths):
     seen = {}
     for key, tokens, path, number, conditions in read_entries(root, paths):
         kind = key.split(".")[0]
-        if kind not in ("item", "entity", "block", "layer"):
+        if kind not in ("item", "entity", "particle", "block", "layer"):
             continue
         for token in tokens:
             for identity in identities(kind, token):

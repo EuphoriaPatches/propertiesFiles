@@ -129,7 +129,7 @@ def sort_properties_file(file_path):
             result_lines.extend(process_dimension_section(dimension_section))
             continue
 
-        section_match = re.match(r'^(item|block|entity)\.\d+\s*=', line)
+        section_match = re.match(r'^(item|block|entity|particle)\.\d+\s*=', line)
 
         if section_match:
             current_section = [line]
