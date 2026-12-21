@@ -2,14 +2,14 @@
 
 ## What Are These Files?
 
-These `.properties` files help Euphoria Patches recognize blocks, items, entities, and dimensions from different mods. By contributing to these files, you help improve compatibility for everyone!
+These `.properties` files help Euphoria Patches recognize blocks, items, entities, particles, and dimensions from different mods. By contributing to these files, you help improve compatibility for everyone!
 
 <picture style="pointer-events: none;">
 <img src="https://img.shields.io/github/commits-difference/EuphoriaPatches/propertiesFiles?base=release&head=main&style=for-the-badge&logo=github&logoColor=%23e661e8&label=Commits%20since%20last%20Euphoria%20Patches%20Update&labelColor=0d1117&color=magenta" alt="Commits since last update">
 </picture>
 
-## Current Total Modded Blocks: <ins>60.44K</ins> | All Supported Mods: [<ins>List</ins>](https://www.euphoriapatches.com/properties/list)
-[60440]: #
+## Current Total Modded Blocks: <ins>60.51K</ins> | All Supported Mods: [<ins>List</ins>](https://www.euphoriapatches.com/properties/list)
+[60514]: #
 
 ## ⚠️ IMPORTANT REMINDERS ⚠️
 - **Please use the templates provided below!**
@@ -27,7 +27,7 @@ We encourage everyone to try the GitHub method when possible, as it makes tracki
 
 ## Getting Started (Step-by-Step)
 
-1. Find the property file you want to modify (block, item, entity, or dimension) - for blocks we have a custom workflow [See detailed instructions below](#euphoria-patcher-properties-merger)
+1. Find the property file you want to modify (block, item, entity, particle, or dimension) - for blocks we have a custom workflow [See detailed instructions below](#euphoria-patcher-properties-merger)
 2. Follow the template provided at the top of each file (see examples below)
 3. Add your mod entries
 4. Document your changes in `addedMods.md`
@@ -105,6 +105,31 @@ lastModInThisIDName:modId1 lastModInThisIDName:modId2 lastModInThisIDName:modId3
 
 # Description of the Next Entity ID
 entity.YYYYY = ...
+```
+
+**Important Notes:**
+- Group IDs by mods (each mod on its own line)
+- Use a backslash `\` at the end of each line EXCEPT the last line of an entry
+- Always add a blank line with just `\` between different mods
+</p>
+</details>
+
+<details><summary>✨ <strong>particle.properties</strong> template (click to expand)</summary>
+<p>
+
+#### Template for Modded Particles:
+```properties
+# Description of the particle ID
+particle.XXXXX = vanillaId1 vanillaId2 vanillaId3 ... \
+\
+modName1:modId1 modName1:modId2 modName1:modId3 ... \
+\
+modName2:modId1 modName2:modId2 modName2:modId3 ... \
+...
+lastModInThisIDName:modId1 lastModInThisIDName:modId2 lastModInThisIDName:modId3
+
+# Description of the Next particle ID
+particle.YYYYY = ...
 ```
 
 **Important Notes:**

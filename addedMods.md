@@ -1,4 +1,4 @@
-### Last updated: November 30, 2026, 08:18 UTC
+### Last updated: December 17, 2026, 21:45 UTC
 [# Copyright (c) 2026 SpacEagle17 – MIT License (https://opensource.org/licenses/MIT) or credit-only use, see https://github.com/EuphoriaPatches/propertiesFiles#license]: #
 # CURRENTLY ADDED MODS
 ### WHERE TO CONTRIBUTE:
@@ -92,7 +92,7 @@ Here we can keep track of what mods have been added and what version a contribut
 | [Bosses Of Mass Destruction](https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction) | 1.7.5 | Fully Added | # Added all blocks, almost all items, and some of the entities. I unfortunately couldn't find any good IDs for the Void Blossom or Obsidilith.
 | [Botania](https://modrinth.com/mod/botania) | | Partial Support |
 | [Bountiful](https://modrinth.com/mod/bountiful) | 6.0.4 | Fully Added | # Changed Bounty Board to have no properties as the paper had a metalic shine
-| [Bountiful Fares](https://modrinth.com/mod/bountiful-fares) | | Fully Added |
+| [Bountiful Fares](https://modrinth.com/mod/bountiful-fares) | 3.1.2 | Fully Added |
 | [Bountiful Pears](https://modrinth.com/mod/bountiful-pears) | 1.0.1 | Miniscule |
 | [The Box Of Horrors](https://modrinth.com/mod/the-box-of-horrors) | | Partial Support |
 | [Brazilian Delight](https://modrinth.com/mod/braziliandelight) | 1.1.0 | Foliage Only |
@@ -377,6 +377,7 @@ Here we can keep track of what mods have been added and what version a contribut
 | [Neapolitan](https://www.curseforge.com/minecraft/mc-mods/neapolitan) | 5.0.0 | Foliage Only |
 | [Nekomas Fixed](https://modrinth.com/mod/nekomas-fixed) | 0.5.4 | Fully Added |
 | [Neo Eco AE Extension](https://modrinth.com/mod/neoecoae) | 21.1.1 | Ores Only |
+| [Neo Vitae](https://modrinth.com/mod/neovitae) | 1.1.57 | Partial Support | # Light sources and emissive blocks. Blood Lamp colors need 1.1.57 or newer
 | [Neon Lamps](https://curseforge.com/minecraft/mc-mods/neon-lamps) | 1.0.0 | Fully Added |
 | [Nether Archives](https://modrinth.com/mod/nether-archives) | 0.3.6 | Fully Added |
 | [Nether's Delight](https://modrinth.com/mod/nethers-delight) | | In Testing | # Why is soil in the Deepslate Diamond Ore ID??
@@ -405,6 +406,7 @@ Here we can keep track of what mods have been added and what version a contribut
 | [Pam's HarvestCraft 2 - Crops](https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-crops) | | Partial Support |
 | [Pam's HarvestCraft 2 - Trees](https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-trees) | | Fully Added |
 | [Philip's Ruins](https://modrinth.com/mod/philips-ruins) | | Miniscule | # Light sources only
+| [Physics Mod](https://modrinth.com/mod/physicsmod) | 190b | Particles Only |
 | [Placeable Items](https://www.curseforge.com/minecraft/mc-mods/placeable-items) | 3.3 | Fully Added |
 | [Player Plates \(Obsidian Plates\)](https://www.curseforge.com/minecraft/mc-mods/player-plates) | 1.3.1.1 | Fully Added |
 | [PlusTiC](https://www.curseforge.com/minecraft/mc-mods/plusticminusbad) | 8.0.1.0 | Fully Added | # Rich history with this one, will not link original but it's uploaded safe counterpart made by someone else.
@@ -459,6 +461,7 @@ Here we can keep track of what mods have been added and what version a contribut
 | [Soul Shards Respawn](https://www.curseforge.com/minecraft/mc-mods/soul-shards-respawn) | 1.1.2 | Miniscule |
 | [SoulsWeapons](https://modrinth.com/mod/mariums-soulslike-weaponry) | 1.2 | Partial Support | #Added Ore Glowing
 | [Spawn](https://www.curseforge.com/minecraft/mc-mods/spawn-mod) | 4.0.8 | Partial Support | # Most foliage added with a handful of mobs, bubbles refuse to render with any tested ID
+| [Species](https://modrinth.com/mod/species) | 4.1 | Partial Support |
 | [Spectrum](https://modrinth.com/mod/spectrum) | 1.8.9 | In Testing |
 | [Spelunker's Charm II](https://modrinth.com/mod/spelunkers-charm-ii) | 3.6.0 | Partial Support |
 | [Spelunkery](https://modrinth.com/mod/spelunkery) | 0.3.16 | Fully Added | # Added everything, including the 2 unused blocks.
@@ -476,8 +479,10 @@ Here we can keep track of what mods have been added and what version a contribut
 | [Tainted Magic](https://www.curseforge.com/minecraft/mc-mods/tainted-magic) | 7.6.26-GTNH | Miniscule | # One sapling and one leaf block
 | [TechReborn](https://www.curseforge.com/minecraft/mc-mods/techreborn) | 5.8.7 | Fully Added | #basically added full support, only thing missing is items glowing and what not, but is not rly needed
 | [TerraFirmaCraft](https://modrinth.com/mod/terrafirmacraft) | 4.0.11-beta | Fully Added | # The server day counter does not increment and thus, seasons and other related time features do not currently work properly. Neither does trims due to hardcoded code within Iris
-| [TerraFirmaCraft Plus](https://www.curseforge.com/minecraft/mc-mods/terrafirmacraftplus) | 0.89.1 | Fully Added | # All blocks and fluids added
+| [TerraFirmaCraft Plus](https://www.curseforge.com/minecraft/mc-mods/terrafirmacraftplus) | 0.89.1 | Partial Support | # All light blocks, fluids, foliage and plants added, almost all branches added.
 | [Terrestria](https://modrinth.com/mod/terrestria) | | Foliage Only |
+| [TFC+ Thin Ice](https://www.curseforge.com/minecraft/mc-mods/tfc-thin-ice) | 1.0 | Fully Added |
+| [TFCPlus Bids](https://www.curseforge.com/minecraft/mc-mods/tfcplus-bids) | 1.2.0 | Partial Support | firepit, BrackenFern, MoreGrass and ScrewPress blocks.
 | [Thaumcraft](https://www.curseforge.com/minecraft/mc-mods/thaumcraft) | 1.7.10-4.2.3.5 | Miniscule | # Plants and leaves only
 | [Thaumic Bases](https://www.curseforge.com/minecraft/mc-mods/thaumic-bases) | 1.8.13 | Miniscule | # Saplings only
 | [THE UNDEAD REVAMPED](https://www.curseforge.com/minecraft/mc-mods/theundead) | | Miniscule |
